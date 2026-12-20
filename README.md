@@ -1,3 +1,20 @@
+# gladybird
+
+A personal fork of [Ladybird](https://github.com/LadybirdBrowser/ladybird) for trying things out.
+Expect broken builds and rewritten history. It is not an official Ladybird release.
+
+- `playground` (this branch) and topic branches hold the changes.
+- `master` follows upstream, unmodified.
+
+Report browser bugs upstream only if they also happen in the official Ladybird.
+
+To automate a build from this repository, set `LADYBIRD_DRIVER` to its `ladybird-driver` and use
+[ladybird-mcp](https://github.com/ampersanda/ladybird-mcp), from an AI agent, Playwright or Puppeteer.
+
+The upstream readme follows.
+
+---
+
 # Ladybird
 
 [Ladybird](https://ladybird.org) is a truly independent web browser, using a novel engine based on web standards.
